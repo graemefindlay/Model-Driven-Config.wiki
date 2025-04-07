@@ -1,5 +1,5 @@
-View
-Form
-Dashboard
-Custom Page
-Power Control Framework
+* View
+* Form
+* Dashboard
+* Custom Page
+* Power Control Framework
